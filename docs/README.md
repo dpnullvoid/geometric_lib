@@ -156,3 +156,36 @@ print(f"Square perimeter: {square_perimeter(4)}")
 All functions accept numbers (int or float)
 The result is always a number (int or float)
 Input is not validated; assumes parameters are valid
+
+---
+
+## Testing
+
+This project includes comprehensive unit tests to ensure code quality and correctness.
+
+### Test Coverage
+python -m unittest discover -v
+- **test_rectangle.py**: 8 tests for rectangle functions
+- **test_triangle.py**: 8 tests for triangle functions
+- **test_circle.py**: 8 tests for circle functions
+- **test_square.py**: 8 tests for square functions
+
+**Total: 32 unit tests**
+
+### Running Tests
+
+To run all tests:
+python -m unittest discover -v
+
+To run specific test file:
+python -m unittest test_rectangle.py -v
+
+### Test Results
+
+All tests pass successfully
+
+
+Ran 32 tests in 0.005s
+
+OK
+
